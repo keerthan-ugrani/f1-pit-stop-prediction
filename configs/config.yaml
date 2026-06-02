@@ -1,0 +1,13 @@
+# Reference configuration for the F1 pit-stop prediction pipeline.
+# The CLI currently accepts the most important runtime settings directly.
+
+id_col: id
+target_col: PitNextLap
+n_splits: 5
+seed: 42
+cv_strategy: stratified  # options: stratified, group_race
+group_col: Race
+clip_low: 0.0000001
+clip_high: 0.9999999
+input_dir: /kaggle/input
+output_dir: artifacts

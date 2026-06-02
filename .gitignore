@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Data and generated artifacts
+data/
+artifacts/*
+!artifacts/.gitkeep
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Kaggle / local notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
