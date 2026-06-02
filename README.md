@@ -15,7 +15,7 @@ This is a binary classification problem:
 0 = driver will not pit on the next lap
 ```
 
-The goal of this repository is not only to get a strong Kaggle score, but also to show how a notebook-based machine learning experiment can be converted into a clean, maintainable, reproducible, and interview-ready ML/data engineering project.
+A production-style tabular ML pipeline for Formula 1 pit-stop prediction, converted from a Kaggle notebook into a modular Python package with data validation, feature engineering, cross-validation, ensemble modelling, artifact logging, unit tests, and command-line execution.
 
 ---
 
