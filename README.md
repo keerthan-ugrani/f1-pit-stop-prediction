@@ -1937,26 +1937,3 @@ git push -u origin main
 ```
 
 ---
-
-## Final portfolio positioning
-
-This repository should be presented as:
-
-```text
-A production-style tabular ML pipeline for Formula 1 pit-stop prediction, converted from a Kaggle notebook into a modular Python package with data validation, feature engineering, cross-validation, ensemble modelling, artifact logging, unit tests, and command-line execution.
-```
-
-This makes the project relevant for:
-
-```text
-Data Engineer
-Data Analyst
-Data Scientist
-Machine Learning Engineer
-AI Engineer
-MLOps Engineer
-```
-
-The strongest message is:
-
-> I did not just build a model. I converted an experimental notebook into a reproducible ML pipeline that follows software engineering and data engineering practices.
